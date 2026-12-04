@@ -204,6 +204,7 @@
 | **Glassdoor** | تقييمات الشركات | [glassdoor.com](https://www.glassdoor.com) |
 | **Indeed** | منصة توظيف عالمية | [indeed.com](https://www.indeed.com) |
 | **Stack Overflow Jobs** | وظائف تقنية | [stackoverflow.com/jobs](https://stackoverflow.com/jobs) |
+| **Tivrin (UAE & GCC)** | منصة توظيف عالمية وخليجية بالذكاء الاصطناعي — روابط مباشرة لمواقع التوظيف الرسمية مع مؤشرات الرواتب | [tivrin.com/ae/jobs](https://tivrin.com/ae/jobs) |
 
 ### شركات توظيف تقنية
 
